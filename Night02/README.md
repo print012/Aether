@@ -38,4 +38,6 @@ python verify_public.py
 
 ## 来源与许可
 
-[物理身体来源及 Aether 的研究改动](../NOTICE.md) · [非商业使用许可](LICENSE-ReflexBody-NC) · [第三方声明](THIRD_PARTY_NOTICES.txt)
+物理仿真使用 Google DeepMind 维护的 [MuJoCo](https://github.com/google-deepmind/mujoco)。虚拟人体模型和初始站姿由武汉光影流明科技有限公司提供，来自 [ReflexBody](https://github.com/sola1039/HAST-SEC)。Aether 负责本阶段的运动控制与实验评估。
+
+[各部分来源与贡献说明](../NOTICE.md) · [ReflexBody 非商业许可](LICENSE-ReflexBody-NC) · [第三方声明](THIRD_PARTY_NOTICES.txt)

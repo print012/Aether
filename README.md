@@ -36,6 +36,14 @@ Aether 是一个独立研究项目。我们想知道，**虚拟人体能否把�
 
 [了解两个反馈循环及其边界](ARCHITECTURE.md)
 
+## 仿真、人体与控制
+
+| 部分 | 来源 | 在实验中负责什么 |
+|---|---|---|
+| 物理仿真引擎 | 由 Google DeepMind 维护的 [MuJoCo](https://github.com/google-deepmind/mujoco) | 计算动力学、碰撞、接触力与摩擦 |
+| 虚拟人体模型 | 武汉光影流明科技有限公司提供的 [ReflexBody](https://github.com/sola1039/HAST-SEC) | 定义身体结构、关节、执行器及初始站姿 |
+| 运动控制与经验学习 | Aether | 开发全身运动策略、局部反射、经验学习和配对验收方法 |
+
 ## 研究记录
 
 | 阶段 | 主要问题 | 入口 |
@@ -54,4 +62,4 @@ python Night02/verify_public.py
 
 脚本核对公开文件指纹并从逐次记录复算统计。公开版没有模型权重和完整物理状态，无法单独重跑神经推理或物理积分。
 
-[研究来源与贡献边界](NOTICE.md) · [非商业使用许可](LICENSE-ReflexBody-NC) · [第三方声明](Night02/THIRD_PARTY_NOTICES.txt)
+[研究来源与贡献边界](NOTICE.md) · [ReflexBody 非商业许可](LICENSE-ReflexBody-NC) · [第三方声明](Night02/THIRD_PARTY_NOTICES.txt)

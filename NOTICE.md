@@ -8,11 +8,21 @@ Aether 由本仓库独立维护。研究问题、控制实现、实验设计和�
 - **经验学习**。用虚拟人体自己的行动与落点拟合控制意图，比较分项练习、联合练习、低速迁移和错配记忆。
 - **实验方法**。调整场地前墙以容纳长路线，开发接触测量、独立重积分、成对验收、失分分析与公开统计核验工具。
 
-## 物理环境与许可
+## 物理仿真引擎 · MuJoCo
 
-实验使用 [HAST-SEC / ReflexBody](https://github.com/sola1039/HAST-SEC) 提供的物理身体、关节与执行器定义及初始站姿。环境所需的 `body_torque.xml` 和 `idle_stand.json` 未随本仓库发布。物理模型及其他上游材料的权利归各自权利人。
+Aether 使用由 **Google DeepMind** 维护的 [MuJoCo](https://github.com/google-deepmind/mujoco) 进行多刚体动力学、碰撞和接触求解。Night02 与 lattice 的运动实验使用原生 MuJoCo 4.2.0，每个物理子步为 5 ms。引擎的许可见 [MuJoCo 官方许可证](https://github.com/google-deepmind/mujoco/blob/main/LICENSE)。
 
-原项目著作权声明与使用条件见 [ReflexBody 非商业使用许可证 0.2](LICENSE-ReflexBody-NC)。相关派生材料继续遵守原非商业限制。[第三方声明](Night02/THIRD_PARTY_NOTICES.txt) 和[许可文件](Night02/licenses/)按上游原文保留，其中列出的软件、模型和数据并非全部随本仓库分发。
+## 虚拟人体模型 · ReflexBody
+
+**武汉光影流明科技有限公司**通过 [HAST-SEC / ReflexBody](https://github.com/sola1039/HAST-SEC) 提供虚拟人体模型及初始站姿。实验采用其中的身体结构、关节和执行器定义。人体定义文件 `body_torque.xml` 和初始站姿文件 `idle_stand.json` 未随本仓库发布。
+
+原项目著作权声明与使用条件见 [ReflexBody 非商业使用许可证 0.2](LICENSE-ReflexBody-NC)。相关派生材料继续遵守原非商业限制。各项上游材料的权利归各自权利人。
+
+## 运动控制模型 · Aether
+
+本文所说的“人体模型”指被控制的仿真身体。Gale、Harbor 和 Lattice 是 Aether 研究中的运动控制策略。局部反射模块与从自采经验拟合的落脚模型也属于 Aether 的研究工作。控制器产生关节目标，运动结果由引擎在人体模型上积分得到。
+
+[第三方声明](Night02/THIRD_PARTY_NOTICES.txt) 和[许可文件](Night02/licenses/)按上游原文保留。其中列出的 WebAssembly 绑定版本和其他软件、模型、数据属于上游发布记录，不能用于判断本仓库实验实际使用的引擎版本。
 
 ## 历史与公开范围
 
