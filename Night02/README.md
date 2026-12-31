@@ -1,5 +1,7 @@
 # Aether · Night02｜连续走跑与足位学习
 
+> **Aether 原创成果仅限非商业使用。** 详见 [Aether 非商业使用许可 1.0](../LICENSE-Aether-NC)。第三方材料各自适用原许可。
+
 [项目首页](../README.md) · [五层架构](../ARCHITECTURE.md) · [下一阶段 lattice](../lattice/)
 
 这一阶段，Aether 研究两个问题。虚拟人体能否在一条不中断的路线中完成走跑和掉头？冻结运动网络后，练习经验能否帮助它踩准指定位置？

@@ -2,6 +2,12 @@
 
 Aether 由本仓库独立维护。研究问题、控制实现、实验设计和结果发布由项目维护者负责。本仓库不代表上游项目，研究结论未获上游背书。
 
+## Aether 自身的使用条件
+
+Aether 是独立的非商业研究项目。**项目原创成果仅限非商业使用**，范围包括本仓库发布的原创控制与学习代码、配置、实验数据、评估工具、文档和演示录像。使用、修改、分享以及模型训练等具体条件见 [Aether 非商业使用许可 1.0](LICENSE-Aether-NC)。
+
+Aether 的非商业要求由项目自身提出，即使某项原创成果不涉及 ReflexBody，这项要求也适用。第三方许可独立生效。取得某一方的授权不代表取得了其他方的授权。
+
 ## Aether 的研究工作
 
 - **运动控制**。设计分层控制接口，研究步态生成、走跑切换、转向、稳停与局部接触反馈。lattice 阶段冻结 Lattice，分别测量 L4 反射和 L5 经验的贡献。
@@ -10,7 +16,7 @@ Aether 由本仓库独立维护。研究问题、控制实现、实验设计和�
 
 ## 物理仿真引擎 · MuJoCo
 
-Aether 使用由 **Google DeepMind** 维护的 [MuJoCo](https://github.com/google-deepmind/mujoco) 进行多刚体动力学、碰撞和接触求解。Night02 与 lattice 的运动实验使用原生 MuJoCo 4.2.0，每个物理子步为 5 ms。引擎的许可见 [MuJoCo 官方许可证](https://github.com/google-deepmind/mujoco/blob/main/LICENSE)。
+Aether 使用由 **Google DeepMind** 维护的 [MuJoCo](https://github.com/google-deepmind/mujoco) 进行多刚体动力学、碰撞和接触求解。Night02 与 lattice 的运动实验使用原生 MuJoCo 4.2.0，每个物理子步为 5 ms。MuJoCo 引擎本身按 Apache License 2.0 发布，详见 [MuJoCo 官方许可证](https://github.com/google-deepmind/mujoco/blob/main/LICENSE)。
 
 ## 虚拟人体模型 · ReflexBody
 

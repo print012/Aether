@@ -1,6 +1,6 @@
 # Aether 的五层架构
 
-[项目首页](README.md) · [lattice 实验报告](lattice/REPORT.md) · [来源与许可](NOTICE.md)
+[项目首页](README.md) · [lattice 实验报告](lattice/REPORT.md) · [Aether 非商业许可](LICENSE-Aether-NC) · [来源与许可](NOTICE.md)
 
 Aether 把两类问题分开研究。脚刚要落地时，身体能否及时调整？同一种失误出现多次后，下一次练习能否改变它的选择？
 
