@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+*.pt
+*.pth
+*.npz
+*.npy
+*.safetensors
+*.onnx
+*.ckpt
+*.bin
+*.dll
+*.exe
+*.zip
+PRIVATE/

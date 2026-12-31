@@ -1,0 +1,23 @@
+{
+  "name": "41_Abort",
+  "plan": {
+    "folder": "stride/Hard/Stride012_L",
+    "slow": 1,
+    "camera": "side",
+    "title": "快速变向 · 胸部倾角超限",
+    "t0": 0,
+    "t1": 6174
+  },
+  "frames": 1544,
+  "duration": 30.88,
+  "fps": 50,
+  "substepStride": 4,
+  "firstLoggedFrame": 3,
+  "lastLoggedFrame": 6173,
+  "model": "ac126153870cc89b544d0a09fa66bb5f0850df774faf37ab71ab77b917a079b1",
+  "raw": "5c4a02cc36098ec6ac480764fc15b469c9462c44d059262d2816f621b7ac3044",
+  "verification": "9afea8e77b15928ecae44cadb7e7264e349640ab1c7a13da4a5f4775491e35c5",
+  "videoSHA": "48466914714ec948491a79af96414a95b18f0ea1c0058ae1f72dce0a11cc156f",
+  "bytes": 13657616,
+  "wall": 28.334418773651123
+}

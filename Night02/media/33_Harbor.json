@@ -1,0 +1,23 @@
+{
+  "name": "33_Harbor",
+  "plan": {
+    "folder": "stride/Dash/Stride015_L",
+    "slow": 1,
+    "camera": "side",
+    "title": "Harbor · 从第一帧到停车",
+    "t0": 0,
+    "t1": 20468
+  },
+  "frames": 5117,
+  "duration": 102.34,
+  "fps": 50,
+  "substepStride": 4,
+  "firstLoggedFrame": 3,
+  "lastLoggedFrame": 20467,
+  "model": "ac126153870cc89b544d0a09fa66bb5f0850df774faf37ab71ab77b917a079b1",
+  "raw": "7b834d95ccb9b772cb13159ba634cdce47be0314561fab2b2a2ebb7d494dbdfc",
+  "verification": "969cc657bffd6f7653adae66c965a3d3ff585334f3537063d5f94bba3c5f3880",
+  "videoSHA": "6437bd65c25904be4e9411485385efe08b16a45b5171433a7406b30beeae7d3f",
+  "bytes": 38770452,
+  "wall": 126.96529054641724
+}
