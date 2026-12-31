@@ -1,4 +1,8 @@
-# lattice · 局部反射与运动记忆
+# Aether · lattice｜局部反射与运动记忆
+
+[项目首页](../README.md) · [五层架构](../ARCHITECTURE.md)
+
+这一阶段，Aether 把全身运动、局部反射和经验学习放在同一个物理环境里检验。我们固定底层控制器，逐项关闭反射或更换记忆，观察身体在哪一步失去平衡、怎样恢复，以及最后能否把脚落在指定位置。
 
 [80 秒视频摘要](media/HIGHLIGHTS.mp4) · [完整报告](REPORT.md) · [逐条成绩](evidence/) · [上一轮 Night02](../Night02/)
 
@@ -48,4 +52,6 @@ python lattice/verify_public.py
 
 这是研究源码与公开证据快照。源码保留原工作站路径和实验入口，仅公开核验脚本可独立运行。未分发模型权重、初态种子表、完整物理状态、训练缓存或运行二进制。公开材料不能单独重新推理或积分。视频若不能内嵌播放，请下载原文件。
 
-基于 HAST-SEC / ReflexBody 的非商业研究扩展，新增局部反射、经验组合、扰动与足位验证。参见[来源与范围](../NOTICE.md)、[许可](../LICENSE-ReflexBody-NC)和[第三方声明](../Night02/THIRD_PARTY_NOTICES.txt)。
+## 来源与许可
+
+[物理身体来源及 Aether 的研究改动](../NOTICE.md) · [非商业使用许可](../LICENSE-ReflexBody-NC) · [第三方声明](../Night02/THIRD_PARTY_NOTICES.txt)

@@ -1,4 +1,8 @@
-# Aether · Night02
+# Aether · Night02｜连续走跑与足位学习
+
+[项目首页](../README.md) · [五层架构](../ARCHITECTURE.md) · [下一阶段 lattice](../lattice/)
+
+这一阶段，Aether 研究两个问题。虚拟人体能否在一条不中断的路线中完成走跑和掉头？冻结运动网络后，练习经验能否帮助它踩准指定位置？
 
 在原生 MuJoCo 5 ms 闭环里，Harbor 从静站起步，走、跑、回走、转弯、两次掉头并停稳。高速档实测跑段平均 **2.029 m/s**，32 次均完成并停稳，其中 **29 次**通过从重置首帧开始的全部严格检查。
 
@@ -31,4 +35,7 @@ python verify_public.py
 - [actorShelter.c](actorShelter.c) 是 Harbor 控制器，[actorGale.c](actorGale.c) 是 Gale 控制器。[模型谱系](docs/LINEAGE.md) 记录二者区别。高速阶段使用 5 ms 反馈修正，运行时无 MPC、候选试算或动作回放。
 - [strict.py](strict.py)、[audit_stride.py](audit_stride.py)、[independent.py](independent.py) 展示判定和独立重积分方法。[stones.py](stones.py) 与 [memoryfit.py](memoryfit.py) 展示足位经验的建模及对照。
 - 这是研究源码与部分公开证据快照。权重、私有数据、完整原始状态、训练缓存、二进制和本机环境未发布。仅 verify_public.py 是本包独立验证入口，不能据此重积分或重新推理。原始报告及源码保留了工作站路径、未打包的依赖和历史入口，报告中的本机操作说明仅适用于原归档。
-- 基于 [sola1039/HAST-SEC](https://github.com/sola1039/HAST-SEC) 的 ReflexBody 进行的非商业研究扩展。修改涉及步态控制、经验学习、场地前墙与评估工具。保留原作者权利声明，相关派生内容遵守 [ReflexBody 非商业许可](LICENSE-ReflexBody-NC) 和 [第三方声明](THIRD_PARTY_NOTICES.txt)。本分支由研究者维护。
+
+## 来源与许可
+
+[物理身体来源及 Aether 的研究改动](../NOTICE.md) · [非商业使用许可](LICENSE-ReflexBody-NC) · [第三方声明](THIRD_PARTY_NOTICES.txt)
