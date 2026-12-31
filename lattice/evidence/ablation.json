@@ -1,0 +1,245 @@
+{
+  "n": 608,
+  "steps": 12538914,
+  "digest": "6846f3dd82162436be1fac4aaec563ef362bc6b79f2410aaaaa4414ab1839318",
+  "seconds": 186.70044994354248,
+  "workers": 16,
+  "code": "ad80c1ba3864f88658ea8420a04ffd5b0113f40a934dc6b6f30529aaf861dada",
+  "models": {
+    "Unloading": [
+      [
+        "Main",
+        "Dash",
+        "Surge"
+      ],
+      [
+        1024
+      ]
+    ],
+    "Brake": [
+      [
+        "Clear"
+      ],
+      [
+        128
+      ]
+    ],
+    "PushOff": [
+      [
+        "Tempo"
+      ],
+      [
+        1400
+      ]
+    ],
+    "Heel": [
+      [
+        "Tempo"
+      ],
+      [
+        1152
+      ]
+    ],
+    "Friction": [
+      [
+        "Walk"
+      ],
+      [
+        13500
+      ]
+    ],
+    "Buffer": [
+      [
+        "Main"
+      ],
+      [
+        14500
+      ]
+    ],
+    "Curve": [
+      [
+        "Hard",
+        "Lane"
+      ],
+      [
+        0,
+        3072,
+        4096,
+        22152,
+        22664
+      ]
+    ]
+  },
+  "summary": [
+    {
+      "component": "Unloading",
+      "arm": "Main",
+      "n": 64,
+      "removed": 61,
+      "full": 64,
+      "removedMixed": 61,
+      "fullMixed": 64,
+      "sameControl": 0,
+      "gain": 3,
+      "lost": 0,
+      "impactN": 64,
+      "removedImpact": 2.380139135541441,
+      "fullImpact": 2.3801391367862275,
+      "removedRoll": 48.03273380940682,
+      "fullRoll": 48.03326647080169
+    },
+    {
+      "component": "Unloading",
+      "arm": "Dash",
+      "n": 64,
+      "removed": 61,
+      "full": 64,
+      "removedMixed": 61,
+      "fullMixed": 64,
+      "sameControl": 0,
+      "gain": 3,
+      "lost": 0,
+      "impactN": 64,
+      "removedImpact": 2.6858942387611213,
+      "fullImpact": 2.685894240193762,
+      "removedRoll": 48.03233023249615,
+      "fullRoll": 48.033008250141904
+    },
+    {
+      "component": "Unloading",
+      "arm": "Surge",
+      "n": 64,
+      "removed": 61,
+      "full": 64,
+      "removedMixed": 61,
+      "fullMixed": 64,
+      "sameControl": 0,
+      "gain": 3,
+      "lost": 0,
+      "impactN": 64,
+      "removedImpact": 2.8604345198812435,
+      "fullImpact": 2.860434512590905,
+      "removedRoll": 48.03273380940682,
+      "fullRoll": 48.03326647080169
+    },
+    {
+      "component": "Brake",
+      "arm": "Clear",
+      "n": 32,
+      "removed": 30,
+      "full": 29,
+      "removedMixed": 2,
+      "fullMixed": 29,
+      "sameControl": 0,
+      "gain": 0,
+      "lost": 1,
+      "impactN": 0,
+      "removedImpact": null,
+      "fullImpact": null,
+      "removedRoll": 53.30449272251789,
+      "fullRoll": 41.44605354578705
+    },
+    {
+      "component": "PushOff",
+      "arm": "Tempo",
+      "n": 64,
+      "removed": 51,
+      "full": 63,
+      "removedMixed": 64,
+      "fullMixed": 64,
+      "sameControl": 0,
+      "gain": 12,
+      "lost": 0,
+      "impactN": 64,
+      "removedImpact": 2.785896069680173,
+      "fullImpact": 2.7855643947571416,
+      "removedRoll": 48.03326647080169,
+      "fullRoll": 48.03326647080169
+    },
+    {
+      "component": "Heel",
+      "arm": "Tempo",
+      "n": 64,
+      "removed": 50,
+      "full": 63,
+      "removedMixed": 50,
+      "fullMixed": 64,
+      "sameControl": 0,
+      "gain": 14,
+      "lost": 1,
+      "impactN": 64,
+      "removedImpact": 2.7871955797363435,
+      "fullImpact": 2.7855643947571416,
+      "removedRoll": 48.03326647080169,
+      "fullRoll": 48.03326647080169
+    },
+    {
+      "component": "Friction",
+      "arm": "Walk",
+      "n": 64,
+      "removed": 56,
+      "full": 61,
+      "removedMixed": 56,
+      "fullMixed": 61,
+      "sameControl": 0,
+      "gain": 7,
+      "lost": 2,
+      "impactN": 0,
+      "removedImpact": null,
+      "fullImpact": null,
+      "removedRoll": 48.2283446485582,
+      "fullRoll": 48.034096336911894
+    },
+    {
+      "component": "Buffer",
+      "arm": "Main",
+      "n": 64,
+      "removed": 64,
+      "full": 64,
+      "removedMixed": 64,
+      "fullMixed": 64,
+      "sameControl": 0,
+      "gain": 0,
+      "lost": 0,
+      "impactN": 64,
+      "removedImpact": 2.4034103653704335,
+      "fullImpact": 2.3801391367862275,
+      "removedRoll": 48.03326647080169,
+      "fullRoll": 48.03326647080169
+    },
+    {
+      "component": "Curve",
+      "arm": "Hard",
+      "n": 64,
+      "removed": 37,
+      "full": 44,
+      "removedMixed": 37,
+      "fullMixed": 44,
+      "sameControl": 0,
+      "gain": 7,
+      "lost": 0,
+      "impactN": 60,
+      "removedImpact": 2.7258246132318122,
+      "fullImpact": 2.695040929080946,
+      "removedRoll": 48.381304758341386,
+      "fullRoll": 48.03280685110262
+    },
+    {
+      "component": "Curve",
+      "arm": "Lane",
+      "n": 64,
+      "removed": 45,
+      "full": 53,
+      "removedMixed": 45,
+      "fullMixed": 53,
+      "sameControl": 0,
+      "gain": 8,
+      "lost": 0,
+      "impactN": 64,
+      "removedImpact": 2.63764288016833,
+      "fullImpact": 2.6367196222676634,
+      "removedRoll": 54.869564046906724,
+      "fullRoll": 53.781650283153894
+    }
+  ]
+}

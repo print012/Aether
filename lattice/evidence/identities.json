@@ -1,0 +1,21 @@
+{
+  "weights": {
+    "Lattice": "f68e0f0493781e3fe2ea2e82322eb9ce2985ec295f8e3d819cab67c101c9e5e9",
+    "L34": "343d4dcf6c266cef73435ae2f14c974df9da0ce9dc67f8e436ab070aa78ce13b",
+    "L5_Few": "37a72669efe76447d7b5ea0a8ad2fcc53c3956ecbd45a08d44b3b329d05a68a8",
+    "L5_Joint": "d72f268a8c68c85d9a4b14701a0d7213d8646ab9e73d38d3f123e62c33a49cc3",
+    "L5_JointTuned": "b06d964c6612a224a246dc5845593149110c4e2fd4e3eff533ba15d9a75aea01",
+    "L5_Quiet": "dc4186a5d0554dccb4d37918f1f30dc00e4f16e7ec2a4c02abbe8f3c683876ea",
+    "L5_Split": "eedbd43fbcec1030c38e653b31e77c57b3d31e7096ab87bed0bdd8fb79dda938",
+    "L5_Wrong": "690ae2352422dcae9fc645ddbc0a1f1f67fa5409f2995b3c9ca63ef1343afa27",
+    "NoSense": "4c68dbe4f51bef80f1856163582e1427c49973d44559fd05a701f52ef144fb3d"
+  },
+  "protocols": {
+    "bridge.lock.json": "26ed8a441935b4d3a0abf9080db0c7e836a1d1a498751ceeb281747d87c75402",
+    "confirm.lock.json": "70ebdab3e7792f340f19d6019e0c8b316ef36c8d0a70ad02ad18b69d594da2fe",
+    "lattice.lock.json": "cf28473374925de0726522a76172c10828c3c5ea6489ceb10be35ebffee5d192",
+    "motor.lock.json": "4c75954d2aaaee9e47d9e5965c78b07d3fbaaaa65aa50452cd0eab503c0f734a",
+    "recall.lock.json": "ca2c642d306bf28c24cde5bad24076c8fe0c1740b53f816fe179dba5f9171974"
+  },
+  "world": "b1f2f5224a444feceed75fd72d89c22049d318667788b1f8fd4874b9c391f144"
+}

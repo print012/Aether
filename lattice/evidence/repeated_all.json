@@ -1,0 +1,24 @@
+{
+  "scope": "all",
+  "n": 2608,
+  "counts": {
+    "motor": 1888,
+    "practice": 48,
+    "recall": 672
+  },
+  "steps": 54376501,
+  "wall": 1076.8935897350311,
+  "utc": 1798703516.4701824,
+  "workers": 13,
+  "pins": [
+    "4c75954d2aaaee9e47d9e5965c78b07d3fbaaaa65aa50452cd0eab503c0f734a",
+    "ca2c642d306bf28c24cde5bad24076c8fe0c1740b53f816fe179dba5f9171974"
+  ],
+  "code": "28cf81ad461c97ddc76b9d247d32ac0ddeb7cb4cd35c10e6752f204efd20ed8c",
+  "rawExact": true,
+  "realActuationReproduced": true,
+  "allTrialsReintegrated": true,
+  "memoryRefitted": true,
+  "allVerdictsIdentical": true,
+  "ledger": "95e72cc1ae67be3b3bf545e97788c5a9494843aaffa5c12fdc514658ee844d1a"
+}

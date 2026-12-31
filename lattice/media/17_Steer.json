@@ -1,0 +1,29 @@
+{
+  "name": "17_Steer",
+  "recipe": [
+    "17_Steer",
+    13,
+    "edge",
+    4,
+    "feet",
+    "连续变向 · 修复摆动脚擦地",
+    "slip"
+  ],
+  "refs": [
+    "motor_ReflexBlind_Hard_14_L_L3",
+    "motor_ReflexBlind_Hard_14_L_L34"
+  ],
+  "sources": [
+    "191c9c2b14390542ce50e3fa57c271b4ad8c7bdd520e51a71b62c9023c61bb30",
+    "efedf0c02aac46419cebeef09b0c3cfb2aa86e0f6cbdb11b200e46109a5b7c89"
+  ],
+  "view": 13,
+  "frames": 894,
+  "seconds": 17.88,
+  "preview": 420,
+  "first": 5588,
+  "last": 6481,
+  "sha": "4bd3ce99ad3775840069c846c523ff1f37292fde5480ff2df6bd9ca1ed6760ab",
+  "bytes": 9657406,
+  "wall": 23.4068603515625
+}

@@ -11,3 +11,7 @@ Aether 独立维护五层虚拟人体控制研究。本仓库从 [Night02 公开
 ## 可核验范围
 
 保留 Night02 的原始公开文件清单与哈希，另附上游声明引用的三个许可文件。未随仓库发布神经网络权重、私有数据或完整物理状态。统计验证入口为 [verify_public.py](Night02/verify_public.py)。
+
+## lattice 后续研究
+
+[lattice](lattice/) 延续上述物理身体与非商业许可，包含冻结的 Lattice 控制路径源码、L4 局部反射、L5 经验拟合与配对验收方法。其原始实验路径是历史记录，公开版省略工作站环境、模型权重、完整身体状态及种子表。公开核验见 [lattice/verify_public.py](lattice/verify_public.py)。

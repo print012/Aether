@@ -1,0 +1,126 @@
+{
+  "fitted": {
+    "Geometry": {
+      "source": null,
+      "control": "Geometry",
+      "episodes": 0,
+      "samples": 0,
+      "steps": 0,
+      "time": 0.0,
+      "fitting": 0.0,
+      "complete": 0,
+      "safe": 0,
+      "elements": 0
+    },
+    "Damped": {
+      "source": null,
+      "control": "Damped",
+      "episodes": 0,
+      "samples": 0,
+      "steps": 0,
+      "time": 0.0,
+      "fitting": 0.0,
+      "complete": 0,
+      "safe": 0,
+      "elements": 0
+    },
+    "Wrong": {
+      "source": "separate",
+      "control": "scramble",
+      "episodes": 16,
+      "samples": 512,
+      "steps": 348932,
+      "time": 39.87286750000021,
+      "fitting": 0.0010450999998283805,
+      "complete": 16,
+      "safe": 10,
+      "elements": 314,
+      "sha": "690ae2352422dcae9fc645ddbc0a1f1f67fa5409f2995b3c9ca63ef1343afa27",
+      "bytes": 4126
+    },
+    "Few": {
+      "source": "separate",
+      "control": "aligned",
+      "episodes": 2,
+      "samples": 64,
+      "steps": 43604,
+      "time": 4.782018500000049,
+      "fitting": 0.0002762000003713183,
+      "complete": 2,
+      "safe": 1,
+      "elements": 314,
+      "sha": "37a72669efe76447d7b5ea0a8ad2fcc53c3956ecbd45a08d44b3b329d05a68a8",
+      "bytes": 4128
+    },
+    "Split": {
+      "source": "separate",
+      "control": "aligned",
+      "episodes": 16,
+      "samples": 512,
+      "steps": 348932,
+      "time": 39.87286750000021,
+      "fitting": 0.0006769999999960419,
+      "complete": 16,
+      "safe": 10,
+      "elements": 314,
+      "sha": "eedbd43fbcec1030c38e653b31e77c57b3d31e7096ab87bed0bdd8fb79dda938",
+      "bytes": 4131
+    },
+    "Joint": {
+      "source": "joint",
+      "control": "aligned",
+      "episodes": 16,
+      "samples": 512,
+      "steps": 348572,
+      "time": 39.91874979999375,
+      "fitting": 0.0006257000004552538,
+      "complete": 16,
+      "safe": 2,
+      "elements": 314,
+      "sha": "d72f268a8c68c85d9a4b14701a0d7213d8646ab9e73d38d3f123e62c33a49cc3",
+      "bytes": 4130
+    },
+    "Quiet": {
+      "source": "slow",
+      "control": "aligned",
+      "episodes": 16,
+      "samples": 512,
+      "steps": 125868,
+      "time": 12.955092799995327,
+      "fitting": 0.00065080000058515,
+      "complete": 16,
+      "safe": 9,
+      "elements": 314,
+      "sha": "dc4186a5d0554dccb4d37918f1f30dc00e4f16e7ec2a4c02abbe8f3c683876ea",
+      "bytes": 4129
+    }
+  },
+  "data": {
+    "separate": {
+      "steps": 348932,
+      "seconds": 39.87286750000021,
+      "wall": 22.10600519180298,
+      "n": 512,
+      "episodes": 16
+    },
+    "joint": {
+      "steps": 348572,
+      "seconds": 39.91874979999375,
+      "wall": 21.86355233192444,
+      "n": 512,
+      "episodes": 16
+    },
+    "slow": {
+      "steps": 125868,
+      "seconds": 12.955092799995327,
+      "wall": 7.99657416343689,
+      "n": 512,
+      "episodes": 16
+    }
+  },
+  "aggregate": 823372,
+  "wall": 52.13659644126892,
+  "utc": 1798701735.8614771,
+  "l3": "f68e0f0493781e3fe2ea2e82322eb9ce2985ec295f8e3d819cab67c101c9e5e9",
+  "l4": "343d4dcf6c266cef73435ae2f14c974df9da0ce9dc67f8e436ab070aa78ce13b"
+}

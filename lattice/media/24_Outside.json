@@ -1,0 +1,31 @@
+{
+  "name": "24_Outside",
+  "recipe": [
+    "24_Outside",
+    22,
+    "outside",
+    4,
+    "marks",
+    "反例 · 第一次落点越界",
+    "marker"
+  ],
+  "refs": [
+    "Relay_10_R_Damped",
+    "Relay_10_R_Wrong",
+    "Relay_10_R_Split"
+  ],
+  "sources": [
+    "bbef0a799992e9aeeace905e945b446bebe97ce6fffb0e3d276f81951837304b",
+    "0756608b12c34cd02cfe31e2e222626e534a6a3d2204526831618983afc8c358",
+    "8b81e50f31ed95ec09955b48e691de5ddca3d6ef3a90bef48ea51c5c0cd72b9e"
+  ],
+  "view": 22,
+  "frames": 874,
+  "seconds": 17.48,
+  "preview": 502,
+  "first": 18489,
+  "last": 19362,
+  "sha": "1c5b1c3244814c0f3c797388fdb02f5bad28a92b30b9091498affb4103b75657",
+  "bytes": 6038276,
+  "wall": 26.068345546722412
+}

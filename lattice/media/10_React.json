@@ -1,0 +1,31 @@
+{
+  "name": "10_React",
+  "recipe": [
+    "10_React",
+    8,
+    "pulse",
+    4,
+    "front",
+    "侧推 15 N · 落地回正",
+    "slip"
+  ],
+  "refs": [
+    "force_ReflexBlind_15_side_00_L_L3",
+    "force_ReflexBlind_15_side_00_L_NoSense",
+    "force_ReflexBlind_15_side_00_L_L34"
+  ],
+  "sources": [
+    "5b656abea1c248df94942e1c0370b6b826e441a72c3420081b857c4617fee6e5",
+    "b3fd9601dfa7b694e23e367c029faeab00fdfa9f8d370208e29a391d96886e23",
+    "93daee6e0f7e7afb2094604ad1e76a28275b8507fae44f37f8f68ee677a479d7"
+  ],
+  "view": 8,
+  "frames": 961,
+  "seconds": 19.22,
+  "preview": 303,
+  "first": 5151,
+  "last": 6111,
+  "sha": "929ef0672997a49d4c62c749b53370f92887a0cb5011852e100ceedb54085420",
+  "bytes": 9829319,
+  "wall": 23.8127121925354
+}

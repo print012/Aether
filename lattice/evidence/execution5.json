@@ -1,0 +1,12 @@
+{
+  "n": 672,
+  "steps": 14768308,
+  "pairs": 96,
+  "verified": 672,
+  "sha": "e985fffb117314d4a2ec4e97ef47d7d8ecc2ff5dd6efbf6b224a42a75314bf88",
+  "reg": "ca2c642d306bf28c24cde5bad24076c8fe0c1740b53f816fe179dba5f9171974",
+  "wall": 668.5713131427765,
+  "fresh": 672,
+  "utc": 1798702425.4252243,
+  "workerCount": 6
+}

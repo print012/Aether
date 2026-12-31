@@ -1,0 +1,13 @@
+{
+  "sha": "399146c9eda658184013ccc2c1eb1ba48ab814e14a0cd363a61af18c0f9843d3",
+  "manifest": "4c75954d2aaaee9e47d9e5965c78b07d3fbaaaa65aa50452cd0eab503c0f734a",
+  "n": 1888,
+  "fresh": 1888,
+  "wall": 696.238930940628,
+  "utc": 1798702289.6005611,
+  "workers": 15,
+  "steps": 38784821,
+  "allAudited": true,
+  "paired": 864,
+  "oldChecked": 256
+}

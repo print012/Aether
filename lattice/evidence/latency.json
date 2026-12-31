@@ -1,0 +1,158 @@
+{
+  "case": "ReflexBlind Main 000_L",
+  "caller": 1,
+  "warmup": 1,
+  "repeats": 3,
+  "median": {
+    "L3": {
+      "meanUs": 15.80764889061892,
+      "medianUs": 7.050000000000001,
+      "p99Us": 55.35950000000007,
+      "maxBinUs": 137.04999999999998,
+      "physicsUs": 33.238035227715066,
+      "wall": 1.7276296999989427,
+      "steps": 20552.0,
+      "changed": 0.0
+    },
+    "L34": {
+      "meanUs": 17.106967691708835,
+      "medianUs": 8.225,
+      "p99Us": 58.04725000000001,
+      "maxBinUs": 136.75,
+      "physicsUs": 33.236755546905414,
+      "wall": 1.7554848999971,
+      "steps": 20552.0,
+      "changed": 1319.0
+    },
+    "NoSense": {
+      "meanUs": 16.618188010899182,
+      "medianUs": 7.8,
+      "p99Us": 55.81575,
+      "maxBinUs": 106.27499999999999,
+      "physicsUs": 33.16115706500584,
+      "wall": 1.735774400000082,
+      "steps": 20552.0,
+      "changed": 1319.0
+    }
+  },
+  "observations": [
+    {
+      "version": "L34",
+      "run": 1,
+      "meanUs": 17.036288439081357,
+      "medianUs": 8.175,
+      "p99Us": 58.04725000000001,
+      "maxBinUs": 190.7,
+      "physicsUs": 33.236755546905414,
+      "wall": 1.7554848999971,
+      "steps": 20552,
+      "changed": 1319,
+      "raw": "3f939b7f630f8cdfb7f72ef892c39d66bb2a28da1f95ca30b359bf52640d7236"
+    },
+    {
+      "version": "NoSense",
+      "run": 1,
+      "meanUs": 16.52318509147528,
+      "medianUs": 7.875,
+      "p99Us": 55.81575,
+      "maxBinUs": 106.27499999999999,
+      "physicsUs": 33.16115706500584,
+      "wall": 1.7355365000003076,
+      "steps": 20552,
+      "changed": 1319,
+      "raw": "3f939b7f630f8cdfb7f72ef892c39d66bb2a28da1f95ca30b359bf52640d7236"
+    },
+    {
+      "version": "L3",
+      "run": 1,
+      "meanUs": 15.80764889061892,
+      "medianUs": 7.100000000000001,
+      "p99Us": 55.35950000000007,
+      "maxBinUs": 138.5,
+      "physicsUs": 33.33788439081354,
+      "wall": 1.7331238000006124,
+      "steps": 20552,
+      "changed": 0,
+      "raw": "493e9d26638bfaf940795e80a2f2249ae0e419969bdcd023bdd861470198d60b"
+    },
+    {
+      "version": "NoSense",
+      "run": 2,
+      "meanUs": 16.648540288049826,
+      "medianUs": 7.775,
+      "p99Us": 53.90850000000005,
+      "maxBinUs": 90.875,
+      "physicsUs": 33.072109770338656,
+      "wall": 1.735774400000082,
+      "steps": 20552,
+      "changed": 1319,
+      "raw": "3f939b7f630f8cdfb7f72ef892c39d66bb2a28da1f95ca30b359bf52640d7236"
+    },
+    {
+      "version": "L3",
+      "run": 2,
+      "meanUs": 15.823394316854808,
+      "medianUs": 7.05,
+      "p99Us": 56.85375000000001,
+      "maxBinUs": 137.04999999999998,
+      "physicsUs": 33.238035227715066,
+      "wall": 1.7276296999989427,
+      "steps": 20552,
+      "changed": 0,
+      "raw": "493e9d26638bfaf940795e80a2f2249ae0e419969bdcd023bdd861470198d60b"
+    },
+    {
+      "version": "L34",
+      "run": 2,
+      "meanUs": 17.106967691708835,
+      "medianUs": 8.25,
+      "p99Us": 58.28825000000008,
+      "maxBinUs": 136.75,
+      "physicsUs": 33.23739782016349,
+      "wall": 1.7561548000012408,
+      "steps": 20552,
+      "changed": 1319,
+      "raw": "3f939b7f630f8cdfb7f72ef892c39d66bb2a28da1f95ca30b359bf52640d7236"
+    },
+    {
+      "version": "L3",
+      "run": 3,
+      "meanUs": 15.691450953678471,
+      "medianUs": 7.050000000000001,
+      "p99Us": 53.7565,
+      "maxBinUs": 103.44999999999999,
+      "physicsUs": 33.18945114830673,
+      "wall": 1.72478559999945,
+      "steps": 20552,
+      "changed": 0,
+      "raw": "493e9d26638bfaf940795e80a2f2249ae0e419969bdcd023bdd861470198d60b"
+    },
+    {
+      "version": "L34",
+      "run": 3,
+      "meanUs": 17.3008466329311,
+      "medianUs": 8.225,
+      "p99Us": 57.925000000000004,
+      "maxBinUs": 130.55,
+      "physicsUs": 32.98388478007007,
+      "wall": 1.7491248000005726,
+      "steps": 20552,
+      "changed": 1319,
+      "raw": "3f939b7f630f8cdfb7f72ef892c39d66bb2a28da1f95ca30b359bf52640d7236"
+    },
+    {
+      "version": "NoSense",
+      "run": 3,
+      "meanUs": 16.618188010899182,
+      "medianUs": 7.8,
+      "p99Us": 57.331500000000005,
+      "maxBinUs": 137.07500000000002,
+      "physicsUs": 33.23790385363956,
+      "wall": 1.7416082999989158,
+      "steps": 20552,
+      "changed": 1319,
+      "raw": "3f939b7f630f8cdfb7f72ef892c39d66bb2a28da1f95ca30b359bf52640d7236"
+    }
+  ],
+  "units": "microseconds per 5 ms step; mean of four substeps per sensor 20 ms tick, medians across runs; no hardware deadline guarantee."
+}

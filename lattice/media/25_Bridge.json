@@ -1,0 +1,31 @@
+{
+  "name": "25_Bridge",
+  "recipe": [
+    "25_Bridge",
+    23,
+    "full",
+    1,
+    "follow",
+    "两次侧推、掉头、连续踩点",
+    "marker"
+  ],
+  "refs": [
+    "Bridge_00_L_15_Memory",
+    "Bridge_00_L_15_Reflex",
+    "Bridge_00_L_15_Together"
+  ],
+  "sources": [
+    "1beef2abad8c61edb176562a4bb85411f6e888519c0a881e3a4611b775984e84",
+    "7975e11988a99b0d536c0cfaed126a857a51d57376a4534cd8d2d30cd4007b8a",
+    "d61d4afe076a766f95326a5227b875e93ec464a1ee492d4149ae0b6ae9f9fb6e"
+  ],
+  "view": 23,
+  "frames": 5231,
+  "seconds": 104.62,
+  "preview": 4270,
+  "first": 3,
+  "last": 20923,
+  "sha": "fc8de08971039d275657b7fb00aeca75000c161754ebef274d8c7bff6b8121f7",
+  "bytes": 35417408,
+  "wall": 106.67813062667847
+}
